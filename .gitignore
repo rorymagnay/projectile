@@ -1,0 +1,11 @@
+# Virtual environment (huge, and rebuildable from requirements.txt)
+.venv/
+
+# Python cache files
+__pycache__/
+
+# Mac system junk
+.DS_Store
+
+# Generated data (anyone can recreate it by running generate_data.py)
+data.csv
